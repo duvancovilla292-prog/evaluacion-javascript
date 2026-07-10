@@ -67,3 +67,14 @@ El centro de control del negocio. En la parte superior muestra un dashboard anal
 
 ![Captura de pantalla](assets/img/admin.png)
 ![Captura de pantalla](assets/img/adminnano.png)
+
+
+
+
+
+# Examen Módulo de ciudades
+
+![Captura de pantalla](assets/img/1.png)
+
+
+
