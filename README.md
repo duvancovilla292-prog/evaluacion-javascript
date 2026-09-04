@@ -78,3 +78,21 @@ El centro de control del negocio. En la parte superior muestra un dashboard anal
 
 
 
+
+EventPass - Gestión Dinámica de Ciudades (Módulo de Evaluación)
+Descripción del Proyecto
+Este repositorio contiene la versión evaluativa y extendida de EventPass, incorporando un módulo CRUD (Crear, Leer, Actualizar, Eliminar) para la gestión dinámica de ciudades operativas. El sistema permite administrar las sedes de los eventos directamente desde el panel de administración, persistiendo los cambios mediante localStorage y actualizando de forma automática los selectores tanto en la vista del cliente como en los formularios de registro de espectáculos.
+
+Tecnologías y Enfoque en JavaScript
+El módulo ha sido desarrollado integrando buenas prácticas de manipulación del DOM y persistencia de datos:
+
+Persistencia de Datos (localStorage): Almacenamiento local utilizando JSON.stringify() y JSON.parse(), con un conjunto de 25 ciudades iniciales precargadas por defecto en caso de que el almacenamiento esté vacío.
+
+Actualización Dinámica de Selects: Funciones centralizadas (actualizarTodosLosSelectsCiudades) que sincronizan automáticamente el menú desplegable de filtrado del cliente (#filtroCiudad) y el selector de registro del administrador (#ciudad) en tiempo real.
+
+Inyección de Estilos y Vistas por DOM Scripting: Creación programática de la sección de administración de ciudades (#moduloCiudadesCRUD), inyección de estilos CSS mediante elementos <style> dinámicos y adición de accesos directos en el menú de navegación.
+
+Manipulación Avanzada de Arreglos: Uso intensivo de métodos funcionales como .filter(), .map(), .find() y Date.now() para la asignación de identificadores únicos y la gestión de altas, bajas y modificaciones de sedes.
+
+Delegación de Eventos: Optimización de escuchadores de eventos mediante .closest('button') en la tabla de ciudades para la gestión eficiente de acciones operativas de edición y eliminación.
+
